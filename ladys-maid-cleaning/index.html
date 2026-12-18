@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept preview: Lady&#39;s Maid Cleaning</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root {
+    --ink: #1f2a24;
+    --muted: #5b6660;
+    --primary: #2f3b45;
+    --primary-dark: #263038;
+    --accent: #b3245f;
+    --primary-ink: #ffffff;
+    --accent-ink: #ffffff;
+    --cream: #fbf8f3;
+    --line: #e6e1d8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--cream); line-height: 1.55; }
+  a { color: inherit; }
+  .demo-bar { background: #2b2b2b; color: #fff; font-size: 13px; padding: 8px 16px; text-align: center; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
+  .brand { font-weight: 800; font-size: 19px; letter-spacing: -0.2px; }
+  .brand span { color: #b3245f; }
+  .call { background: var(--primary); color: var(--primary-ink); text-decoration: none; padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 15px; white-space: nowrap; }
+  .call:hover { background: var(--primary-dark); }
+  .hero { padding: 56px 0 40px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
+  h1 { font-size: 42px; line-height: 1.12; margin: 16px 0 14px; letter-spacing: -0.8px; }
+  .lead { font-size: 18px; color: var(--muted); margin: 0 0 22px; max-width: 34em; }
+  .fine { margin: 0; font-size: 15px; color: var(--muted); }
+  .quote-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .quote-card h2 { font-size: 20px; margin: 0 0 4px; }
+  label { display: block; font-size: 13px; font-weight: 600; margin: 10px 0 4px; }
+  input, select, textarea { width: 100%; padding: 11px 12px; border: 1px solid #cfc8bb; border-radius: 10px; font: inherit; font-size: 15px; background: #fff; }
+  .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .hero .wrap > *, .row > div { min-width: 0; }
+  button { width: 100%; margin-top: 16px; padding: 13px; background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px; font-weight: 700; font-size: 16px; cursor: pointer; }
+  section { padding: 44px 0; }
+  section h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -0.4px; }
+  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin: 0; }
+  .services div { padding: 16px 0; border-top: 1px solid var(--line); }
+  .services dt { font-weight: 700; font-size: 18px; }
+  .services dd { margin: 4px 0 0; color: var(--muted); }
+  blockquote.big { margin: 0; font-size: 30px; line-height: 1.3; letter-spacing: -0.4px; max-width: 26em; }
+  blockquote footer { margin-top: 12px; color: var(--muted); font-size: 15px; letter-spacing: 0; }
+  .more { margin: 22px 0 0; color: var(--muted); }
+  .band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .site-footer { padding: 28px 0 90px; color: var(--muted); font-size: 14px; }
+  .mobile-cta { display: none; }
+  @media (max-width: 820px) {
+    h1 { font-size: 32px; }
+    blockquote.big { font-size: 23px; }
+    .hero { padding: 32px 0 24px; }
+    .hero .wrap, .services { grid-template-columns: minmax(0, 1fr); }
+    .call.desktop { display: none; }
+    .mobile-cta { display: flex; position: fixed; bottom: 0; left: 0; right: 0; gap: 8px; padding: 10px 12px; background: #fff; border-top: 1px solid var(--line); z-index: 10; }
+    .mobile-cta a { flex: 1; text-align: center; text-decoration: none; padding: 12px; border-radius: 10px; font-weight: 700; }
+    .mobile-cta .c1 { background: var(--primary); color: var(--primary-ink); }
+    .mobile-cta .c2 { background: var(--accent); color: var(--accent-ink); }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Concept preview made for Lady&#39;s Maid Cleaning. Not the official site, and the form below doesn't send anything.</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Lady&#39;s Maid <span>Cleaning</span></div>
+    <a class="call desktop" href="tel:+12105804330">Call (210) 580-4330</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Home cleaning in San Antonio.</h1>
+      <p class="lead">Weekly, bi-weekly or monthly cleaning, plus move in/move out. We bring all supplies.</p>
+      <p class="fine">Featured in Voyage San Antonio Magazine. Zelle, Cashapp, Venmo, Visa, Mastercard, Discover, AMEX or cash.</p>
+    </div>
+
+    <form class="quote-card" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Demo only: nothing was sent';">
+      <h2>Request a quote</h2>
+      <label for="name">Name</label>
+      <input id="name" autocomplete="name">
+      <div class="row">
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" autocomplete="tel">
+        </div>
+        <div>
+          <label for="zip">ZIP code</label>
+          <input id="zip" inputmode="numeric">
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="type">Service</label>
+          <select id="type">
+            <option>Weekly, bi-weekly or monthly</option>
+            <option>Deep cleaning</option>
+            <option>Move in / move out</option>
+            <option>Add-ons</option>
+            <option>Kitchens, bathrooms and appliances</option>
+            <option>Carpet and grout care</option>
+          </select>
+        </div>
+        <div>
+          <label for="beds">Bedrooms</label>
+          <select id="beds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5+</option></select>
+        </div>
+      </div>
+      <label for="notes">Anything we should know?</label>
+      <textarea id="notes" rows="2" placeholder="Pets, gate code, preferred day..."></textarea>
+      <button type="submit">Request a quote</button>
+    </form>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What we clean</h2>
+    <dl class="services">
+      <div><dt>Weekly, bi-weekly or monthly</dt><dd>Regular maintenance cleaning on a set schedule.</dd></div>
+      <div><dt>Deep cleaning</dt><dd>A one-time deep clean or a customized cleaning plan.</dd></div>
+      <div><dt>Move in / move out</dt></div>
+      <div><dt>Add-ons</dt><dd>Fridge, oven and windows.</dd></div>
+      <div><dt>Kitchens, bathrooms and appliances</dt><dd>Appliance care, detailed bathroom cleaning and deep kitchen cleanings.</dd></div>
+      <div><dt>Carpet and grout care</dt></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Areas we serve</h2>
+    <p style="margin:0;color:var(--muted)">We clean homes in San Antonio. Some areas we do not cover, so please call.</p>
+  </div>
+</section>
+
+<div class="site-footer">
+  <div class="wrap">Lady&#39;s Maid Cleaning · San Antonio, TX · <a href="tel:+12105804330">(210) 580-4330</a></div>
+</div>
+
+<div class="mobile-cta">
+  <a class="c1" href="tel:+12105804330">Call</a>
+  <a class="c2" href="#name">Get a quote</a>
+</div>
+
+</body>
+</html>
