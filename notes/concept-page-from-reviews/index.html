@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a concept page from a business's own reviews | Fixed Page Studio</title>
+<meta name="description" content="How I built a concept page for a San Antonio house cleaner using only their own site and Google reviews.">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="/">Fixed Page Studio</a>
+    <nav><a href="/#example">Example</a><a href="/#pricing">Pricing</a><a href="/#notes">Notes</a><a href="/#contact">Contact</a></nav>
+  </div>
+</header>
+<main>
+<article>
+  <div class="wrap narrow">
+    <p class="back"><a href="/#notes">All notes</a></p>
+    <p class="date">December 19, 2026</p>
+    <h1>Building a concept page from a business's own reviews</h1>
+
+    <p>Wonder Maid House Cleaning in San Antonio has 64 Google reviews with a 4.9 average. Their website runs on a template from 2019. It has no mobile viewport setting, so phones show a shrunken desktop page, and the only form on it is for leaving a review. To ask for a price, you have to call.</p>
+    <p>I used them as my first concept page. They aren't a client, and I couldn't find an email address to send it to, so it's here as an example of the work.</p>
+
+    <figure>
+      <a href="/wonder-maid/"><img src="/assets/wonder-maid-desktop.png" width="1280" height="860" alt="The Wonder Maid concept page on a desktop screen"></a>
+      <figcaption>The concept page. A gray bar at the top says it's a preview and that the form doesn't send anything.</figcaption>
+    </figure>
+
+    <h2>Only use what the business already says</h2>
+    <p>Every fact on the page comes from their current site or their Google reviews: the services, the phone number, the area, the fact that they take Venmo. I wrote it down as a hard rule because it's tempting to add lines like "same-day quotes" or "satisfaction guaranteed". I don't know whether either is true for them, and a business owner who sees a promise they never made won't trust the rest of the page.</p>
+    <p>The reviews did the most work. One customer described a move-out clean done before a rental inspection. People usually look for that kind of job in a hurry, so move-out cleaning went into the headline next to regular house cleaning.</p>
+
+    <h2>The first screen</h2>
+    <p>Someone landing on the page should know within a few seconds what the business does, where, and how to get a price. So the first screen has a one-line headline, one short paragraph with the rating, and a quote form beside it. On a phone the form moves below the text, and a bar with Call and Get a quote buttons stays fixed at the bottom of the screen.</p>
+    <p>I tested that layout at 375 pixels wide, the width of a smaller iPhone, since that's where the current site fails.</p>
+
+    <h2>Things I left out</h2>
+    <p>A lot of generated websites look alike, and a cleaner who has seen a dozen of them will recognize the pattern. I removed the usual pieces:</p>
+    <ul>
+      <li>Rows of three cards with an icon on each. The services are a plain two-column list divided by thin lines.</li>
+      <li>Numbered "how it works" steps in circles. Booking a cleaner doesn't need a diagram.</li>
+      <li>Small colored labels above headings, decorative check marks and pill-shaped badges.</li>
+      <li>A wall of review cards. There's one long quote set in large type and two short ones under it.</li>
+    </ul>
+    <p>Buttons say what they do in two or three words: "Call", "Request a quote".</p>
+
+    <h2>What's next</h2>
+    <p>The page is a single HTML file with no framework, so it loads quickly and there's nothing to update later. For a real client, the form would send requests to the owner's email, and the page would move to their own domain.</p>
+
+    <p class="back"><a href="/#notes">All notes</a></p>
+  </div>
+</article>
+</main>
+<footer class="foot"><div class="wrap">Fixed Page Studio · <a href="mailto:fixedpagestudio@gmail.com">fixedpagestudio@gmail.com</a></div></footer>
+</body>
+</html>
