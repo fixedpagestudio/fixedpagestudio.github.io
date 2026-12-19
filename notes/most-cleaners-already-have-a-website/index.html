@@ -8,13 +8,14 @@
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="mark" href="/">Fixed Page Studio</a>
-    <nav><a href="/#example">Example</a><a href="/#pricing">Pricing</a><a href="/#notes">Notes</a><a href="/#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="/#example">Example</a><a href="/#pricing">Pricing</a><a href="/#notes">Notes</a><a href="/#contact">Contact</a></nav>
   </div>
 </header>
-<main>
+<main id="main">
 <article>
   <div class="wrap narrow">
     <p class="back"><a href="/#notes">All notes</a></p>
@@ -28,14 +29,15 @@
     <h2>What the numbers said</h2>
     <p>For "house cleaning service San Antonio TX", I looked at the top 46 listings. 43 linked to a website. Of the three that didn't, none had a public email address, and some looked like duplicate listings sharing one phone number.</p>
     <p>Other trades in the same city came out about the same:</p>
-    <table>
-      <tr><th>Search</th><th>Listings checked</th><th>No website</th></tr>
-      <tr><td>House cleaning</td><td class="n">46</td><td class="n">3</td></tr>
-      <tr><td>Lawn care</td><td class="n">41</td><td class="n">6</td></tr>
-      <tr><td>Handyman</td><td class="n">40</td><td class="n">3</td></tr>
-      <tr><td>Mobile car wash</td><td class="n">41</td><td class="n">3</td></tr>
-      <tr><td>Pressure washing</td><td class="n">40</td><td class="n">5</td></tr>
-    </table>
+    <div class="table-wrap"><table>
+      <caption>Google Maps listings without a website, San Antonio, December 2026</caption>
+      <tr><th scope="col">Search</th><th scope="col">Listings checked</th><th scope="col">No website</th></tr>
+      <tr><th scope="row">House cleaning</th><td class="n">46</td><td class="n">3</td></tr>
+      <tr><th scope="row">Lawn care</th><td class="n">41</td><td class="n">6</td></tr>
+      <tr><th scope="row">Handyman</th><td class="n">40</td><td class="n">3</td></tr>
+      <tr><th scope="row">Mobile car wash</th><td class="n">41</td><td class="n">3</td></tr>
+      <tr><th scope="row">Pressure washing</th><td class="n">40</td><td class="n">5</td></tr>
+    </table></div>
     <p>These are only the top results for each search, so the share without a site is probably higher further down the list. Those businesses are also harder for customers to find in the first place.</p>
 
     <h2>Who I contact instead</h2>

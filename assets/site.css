@@ -100,3 +100,12 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; }
   .top nav { gap: 16px; }
   .contact .email { font-size: 22px; }
 }
+
+/* accessibility */
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.contact :focus-visible { outline-color: #fff; }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: #fff; padding: 10px 14px; border-radius: 6px; z-index: 20; text-decoration: none; font-weight: 600; }
+.skip:focus { top: 12px; color: #fff; }
+caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+.table-wrap { overflow-x: auto; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
